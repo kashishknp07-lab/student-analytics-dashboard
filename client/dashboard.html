@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Analyzer - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🎓 EduTrack</h2>
+            </div>
+            <nav>
+                <a href="index.html">
+                    <span class="icon">📝</span> Add Student
+                </a>
+                <a href="dashboard.html" class="active">
+                    <span class="icon">📊</span> Dashboard
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Class Dashboard</h1>
+                <p>Performance analytics and student records</p>
+            </header>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <p class="stat-value" id="totalStudents">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Class Average</h3>
+                    <p class="stat-value" id="classAverage">0%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Highest Score</h3>
+                    <p class="stat-value" id="highestScore">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Lowest Score</h3>
+                    <p class="stat-value" id="lowestScore">-</p>
+                </div>
+            </div>
+
+            <div class="charts-container">
+                <div class="card chart-card">
+                    <h3>Subject Wise Performance (Average)</h3>
+                    <canvas id="barChart"></canvas>
+                </div>
+                <div class="card chart-card">
+                    <h3>Pass vs Fail Distribution</h3>
+                    <div class="pie-container">
+                        <canvas id="pieChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card table-container">
+                <div class="table-header">
+                    <h3>All Students</h3>
+                    <div class="controls">
+                        <select id="filterStatus">
+                            <option value="all">All Status</option>
+                            <option value="Pass">Pass</option>
+                            <option value="Fail">Fail</option>
+                        </select>
+                        <input type="text" id="searchName" placeholder="Search student...">
+                    </div>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll No</th>
+                            <th>Name</th>
+                            <th>Total</th>
+                            <th>%</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentsTableBody">
+                        <!-- Rows will be populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
