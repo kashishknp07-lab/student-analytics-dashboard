@@ -1,6 +1,9 @@
-node_modules
-dist
+node_modules/
 .DS_Store
-server/public
-vite.config.ts.*
-*.tar.gz
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+venv/
+.env
+*.db
