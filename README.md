@@ -1,18 +1,144 @@
-# Student Performance Analytics Dashboard
+\# Student Analytics Dashboard
 
-A lightweight web-based dashboard to visualize student academic performance.
 
-## Features
-- Student marks overview
-- Subject-wise performance
-- Simple charts/visual summaries
-- Responsive UI
 
-## Tech Stack
-HTML, CSS, JavaScript
+A modern student analytics dashboard built using React, TypeScript, Tailwind CSS, and Vite.  
 
-## How to Run
-1. Download and extract the project
-2. Open `index.html` in your browser
+The application helps visualize student performance, analytics, and engagement metrics through interactive charts and dashboards.
 
-This project was created for academic learning and demonstration purposes.
+
+
+\---
+
+
+
+\## Features
+
+
+
+\- Interactive dashboard UI
+
+\- Student performance tracking
+
+\- Analytics charts and visualizations
+
+\- Responsive design
+
+\- Modern React + TypeScript architecture
+
+\- Fast development using Vite
+
+
+
+\---
+
+
+
+\## Tech Stack
+
+
+
+\- React
+
+\- TypeScript
+
+\- Tailwind CSS
+
+\- Vite
+
+\- Node.js
+
+
+
+\---
+
+
+
+\## Project Structure
+
+
+
+```bash
+
+client/     -> Frontend React application
+
+server/     -> Backend/server logic
+
+shared/     -> Shared schemas and utilities
+
+```
+
+
+
+\---
+
+
+
+\## Installation
+
+
+
+Clone the repository:
+
+
+
+```bash
+
+git clone https://github.com/kashishknp07-lab/student-analytics-dashboard.git
+
+```
+
+
+
+Install dependencies:
+
+
+
+```bash
+
+npm install
+
+```
+
+
+
+Run the development server:
+
+
+
+```bash
+
+npm run dev
+
+```
+
+
+
+\---
+
+
+
+\## Future Improvements
+
+
+
+\- Add authentication system
+
+\- Export analytics reports
+
+\- Add database integration
+
+\- Add role-based dashboards
+
+
+
+\---
+
+
+
+\## Author
+
+
+
+Kashish Saxena
+
